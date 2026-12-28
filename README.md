@@ -1,3 +1,5 @@
+# https://discord.gg/JhXDgUtaS8
+
 # Age of Empires III DE Unlocker — Portraits & Level
 
 An in-game panel for **Age of Empires III: Definitive Edition** that unlocks all profile portraits, sets your Home City level and shows multiplayer chat without the `#` mask.
